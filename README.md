@@ -1,6 +1,5 @@
 [pipeline_project.py](https://github.com/user-attachments/files/27092185/pipeline_project.py)
 # Machine-Learning-Project
-#!/usr/bin/env python
 # coding: utf-8
 
 # # MDS 640 Machine Learning
@@ -10,7 +9,7 @@
 # CodeGrade
 # This assignment will be automatically graded through CodeGrade, and you will have unlimited submission attempts. To ensure successful grading, please follow these instructions carefully: Name your notebook as `pipeline_project.ipynb` before submission, as CodeGrade requires this specific filename for grading purposes. Additionally, make sure there are no errors in your notebook, as CodeGrade will not be able to grade it if errors are present. Before submitting, we highly recommend restarting your kernel and running all cells again to ensure that there will be no errors when CodeGrade runs your script.
 
-# ## Assignment Overview
+# Assignment Overview
 # For this assignment your objective is to utilize Scikit-learn functions, including constructing a data pipeline, to preprocess data for running a multiple linear regression model. We will create a machine learning model to predict apartment prices using the available features. 
 
 # This assignment will follow steps outlined in the machine learning checklist provided in the textbook's appendix. It's important to acknowledge that this assignment is meant to stay at a simple, broad overview and in a real-world scenario, extensive data exploration, diverse data refinement techniques, experimentation with multiple models, and meticulous model refinement would be conducted before reaching the final evaluation stage. 
